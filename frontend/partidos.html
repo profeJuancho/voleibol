@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partidos - Academia de Voleibol</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    header {
+      background-color: rgb(148, 148, 46);
+      color: white;
+    }
+
+    .navbar-nav .nav-link {
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+      padding: 10px 20px;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #ffd700;
+    }
+
+    h2 {
+      color: #004aad;
+      font-weight: 600;
+      text-align: center;
+      margin: 50px 0 20px;
+    }
+
+    .partido-card img {
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .tabla-clasificacion th {
+      background-color: #004aad;
+      color: white;
+    }
+
+    .jugador img {
+      border-radius: 50%;
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+    }
+
+    footer {
+      background-color: #002d6b;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+      margin-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-fluid d-flex flex-column flex-lg-row align-items-center justify-content-between">
+        <a class="navbar-brand" href="../frontend/index.html">
+          <img src="../frontend/imagenes/voleibol.png" width="120" alt="Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+          <ul class="navbar-nav text-center">
+            <li class="nav-item"><a class="nav-link" href="../frontend/index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../frontend/partidos.html">Partidos</a></li>
+            <li class="nav-item"><a class="nav-link" href="../frontend/entrenadores.html">Entrenadores</a></li>
+            <li class="nav-item"><a class="nav-link" href="../frontend/ropa_deportiva.html">Ropa deportiva</a></li>
+            <li class="nav-item"><a class="nav-link" href="../frontend/planes.html">Planes y precios</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- PARTIDOS RECIENTES -->
+    <h2>🏐 Últimos Partidos</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card partido-card">
+          <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Partido femenino">
+          <div class="card-body">
+            <h5 class="card-title">Torneo Distrital Femenino</h5>
+            <p class="card-text">El equipo femenino de la academia se impuso con una excelente defensa y trabajo en equipo. Resultado final: <b>3-1</b> sobre VoleyBogotá.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card partido-card">
+          <img src="https://plus.unsplash.com/premium_photo-1708696216310-5abfafa9aec9?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Partido masculino">
+          <div class="card-body">
+            <h5 class="card-title">Liga Metropolitana Masculina</h5>
+            <p class="card-text">Gran actuación del equipo Sub-21 con una remontada en el último set. Resultado: <b>2-3</b> ante PowerVolley.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card partido-card">
+          <img src="https://plus.unsplash.com/premium_photo-1708696216310-5abfafa9aec9?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Entrenamiento especial">
+          <div class="card-body">
+            <h5 class="card-title">Amistoso Juvenil - Academia Norte</h5>
+            <p class="card-text">Encuentro de preparación entre academias. Destacó el jugador <b>Carlos Méndez</b> con 15 puntos en ataque.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLASIFICACIÓN -->
+    <h2>🏆 Clasificación General</h2>
+    <div class="table-responsive">
+      <table class="table table-striped tabla-clasificacion text-center align-middle">
+        <thead>
+          <tr>
+            <th>Posición</th>
+            <th>Equipo</th>
+            <th>Jugados</th>
+            <th>Ganados</th>
+            <th>Perdidos</th>
+            <th>Puntos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Voley Academia Bogotá</td><td>10</td><td>9</td><td>1</td><td>27</td></tr>
+          <tr><td>2</td><td>PowerVolley</td><td>10</td><td>8</td><td>2</td><td>24</td></tr>
+          <tr><td>3</td><td>Universidad Nacional</td><td>10</td><td>6</td><td>4</td><td>18</td></tr>
+          <tr><td>4</td><td>Academia Norte</td><td>10</td><td>4</td><td>6</td><td>12</td></tr>
+          <tr><td>5</td><td>Club Caribe</td><td>10</td><td>2</td><td>8</td><td>6</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- JUGADORES DESTACADOS -->
+    <h2>🌟 Jugadores Destacados</h2>
+    <div class="row text-center">
+
+      <div class="col-md-3 jugador">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="Jugadora 2">
+        <h5 class="mt-3">Laura Gutiérrez</h5>
+        <p>Libero | Precisión 92%</p>
+      </div>
+      <div class="col-md-3 jugador">
+        <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?auto=format&fit=crop&w=400&q=80" alt="Jugador 3">
+        <h5 class="mt-3">Andrés Pérez</h5>
+        <p>Bloqueador Central | Promedio 6 bloqueos por juego</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>📍 Bogotá, Colombia | 📞 +57 310 456 7890 | ✉️ info@voleibolacademia.com</p>
+    <p>&copy; 2025 Academia de Voleibol. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
